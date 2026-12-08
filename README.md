@@ -1,5 +1,9 @@
 # Token Radar — make.fun token-radar-01
 
+[![make.fun](https://make.fun/badge/token-radar-01.svg)](https://make.fun/c/token-radar-01)
+[![rank](https://make.fun/badge/token-radar-01/fahmimuchammad/token-radar/rank.svg)](https://make.fun/c/token-radar-01)
+[![reward](https://make.fun/badge/token-radar-01/fahmimuchammad/token-radar/reward.svg)](https://make.fun/c/token-radar-01)
+
 A token launch radar: 226 pre-token protocols from DefiLlama's sealed snapshot,
 ranked by an implied value the model derives from TVL, seven-day growth, age
 with no token, and chain reach. Every row carries a seven-step farm plan with
